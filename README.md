@@ -112,23 +112,9 @@ The goal of SpendWise is to make personal financial management simple, convenien
 
 ## 📸 Screenshots
 
-Screenshots of the application will be added here.
 
-To add screenshots:
 
-1. Create a folder named `screenshots` in the project root.
-2. Add your app screenshots to that folder.
-3. Replace the examples below with your actual screenshot filenames.
 
-<div align="center">
-
-<!-- Replace these filenames with your actual screenshots -->
-
-<img src="screenshots/home.png" width="220" alt="Home Screen"/>
-<img src="screenshots/analytics.png" width="220" alt="Analytics Screen"/>
-<img src="screenshots/budgets.png" width="220" alt="Budgets Screen"/>
-
-</div>
 
 ---
 
